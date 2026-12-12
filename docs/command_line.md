@@ -139,7 +139,7 @@ The platform preset supplies the normal filtering settings. Explicit flags overr
 | `--depth` | Minimum read coverage at a candidate SNV. |
 | `--n_alt_count` | Candidate SNVs must have more alternate-allele reads than this value; `2` requires at least 3. |
 | `--min_alt_frac` | Minimum alternate-allele fraction; `0` disables this cutoff. |
-| `--min_mapq` | Minimum read mapping quality. |
+| `--min_mapq` | Minimum read mapping quality. If MAPQ is unavailable, LongAllele warns and automatically disables MAPQ filtering and the SNV classifier, unless explicitly overridden. |
 | `--min_baseq` | Minimum base quality. |
 | `--min_dist_to_end` | Exclude bases within this distance of either read end. |
 | `--snv_confidence_path` | Supply known heterozygous SNVs in a TSV with `chrom`, `pos`, `ref` and `alt` columns; positions are 0-based. Provide one file per BAM. |
