@@ -144,6 +144,7 @@ The platform preset supplies the normal filtering settings. Explicit flags overr
 | `--min_dist_to_end` | Exclude bases within this distance of either read end. |
 | `--snv_confidence_path` | Supply known heterozygous SNVs in a TSV with `chrom`, `pos`, `ref` and `alt` columns; positions are 0-based. Provide one file per BAM. |
 | `--snv_classifier` | Supply a compatible custom classifier (`.joblib`). |
+| `--clf_hard_threshold` | Remove candidate SNVs with classifier scores below this cutoff before EM inference; default `0.05`. Applies only when the classifier is enabled. |
 | `--max_iter` | Maximum phasing iterations per gene; default `50`. |
 | `--tol` | Phasing convergence tolerance; default `0.001`. |
 | `--seed` | Random seed; default `42`. |
